@@ -6,12 +6,12 @@ MO ?= $(OUT_DIR)/$(M)
 all: modules
 
 modules:
-	$(MAKE) -C $(KERNEL_SRC) M=$(M) MO=$(MO) modules KBUILD_EXTRA_SYMBOLS="$(OUT_DIR)/../m2391-modules/meizu/power-logger/Module.symvers"
+	$(MAKE) -C $(KERNEL_SRC) M=$(M) MO=$(MO) modules KBUILD_EXTRA_SYMBOLS="$(OUT_DIR)/../sm8550-modules/meizu/power-logger/Module.symvers"
 
 modules_install:
-	$(MAKE) -C $(KERNEL_SRC) M=$(M) MO=$(MO) INSTALL_MOD_STRIP=1 modules_install KBUILD_EXTRA_SYMBOLS="$(OUT_DIR)/../m2391-modules/meizu/power-logger/Module.symvers"
+	$(MAKE) -C $(KERNEL_SRC) M=$(M) MO=$(MO) INSTALL_MOD_STRIP=1 modules_install KBUILD_EXTRA_SYMBOLS="$(OUT_DIR)/../sm8550-modules/meizu/power-logger/Module.symvers"
 
 clean:
-	$(MAKE) -C $(KERNEL_SRC) M=$(M) MO=$(MO) clean KBUILD_EXTRA_SYMBOLS="$(OUT_DIR)/../m2391-modules/meizu/power-logger/Module.symvers"
+	$(MAKE) -C $(KERNEL_SRC) M=$(M) MO=$(MO) clean KBUILD_EXTRA_SYMBOLS="$(OUT_DIR)/../sm8550-modules/meizu/power-logger/Module.symvers"
 
 .PHONY: all modules modules_install clean
